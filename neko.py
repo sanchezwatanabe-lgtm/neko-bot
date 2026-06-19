@@ -5,7 +5,7 @@ import random
 import asyncio
 
 # TUS LLAVES
-DISCORD_TOKEN = "MTUxNjU0MDM4MjEyMzUyNDIzNw.GphuYn.5kV67dOjuK_r6X4f2FvJxdLRa6UYHqlHQi9UgQ"
+DISCORD_TOKEN = "MTUxNjU0MDM4MjEyMzUyNDIzNw.GVztCV.zuvsUBmsY2ghIxpBYU_xErJYRtCo0Wn-9BcHoY"
 GEMINI_API_KEY = "AQ.Ab8RN6JNct1-v7m5jtjTIW7AhYiTcq9Z6JegjN78Z_JP7Iw6fg"
 
 genai.configure(api_key=GEMINI_API_KEY)
